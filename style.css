@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #2c2c2c;
+  line-height: 1.7;
+}
+
+/* Navbar */
+.navbar {
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  font-size: 0.95rem;
+}
+
+/* Hero */
+section.bg-dark {
+  background: linear-gradient(120deg, #0f172a, #1e293b);
+}
+
+section.bg-dark h1 {
+  font-weight: 600;
+}
+
+/* Headings */
+h2 {
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #111827;
+}
+
+/* About text */
+.about-text {
+  max-width: 900px;
+  font-size: 1rem;
+  color: #374151;
+}
+
+/* Skills */
+.skill-badge {
+  background-color: #e5e7eb;
+  color: #111827;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+/* Cards */
+.card {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  transition: box-shadow 0.25s ease;
+}
+
+.project-card {
+  background-color: #ffffff;
+}
+
+
+.card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card-title {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #634b5b;
+}
+
+/* Certifications */
+.cert-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 14px 18px;
+  height: 100%;
+}
+
+.cert-card h6 {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #111827;
+}
+
+.cert-card p {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+
+/* Buttons */
+.btn-outline-primary {
+  border-radius: 6px;
+  font-size: 0.85rem;
+  padding: 6px 14px;
+}
+
+/* Resume Button */
+.btn-outline-info {
+  border-radius: 6px;
+  font-size: 0.9rem;
+  padding: 8px 18px;
+  font-weight: 500;
+}
+
+
+/* Contact */
+#contact a {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  font-size: 0.85rem;
+  color: #3868c8;
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+}
